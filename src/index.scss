@@ -1,0 +1,25 @@
+@use "@/styles/reset";
+@use "@/styles/theme" as *;
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+main {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "sidebar content";
+  position: relative;
+}
+
+.content {
+  background: $main-dark;
+  grid-area: content;
+  width: 100vw;
+  padding-left: 5vw;
+  box-sizing: border-box;
+}

@@ -1,0 +1,18 @@
+.list {
+  display: flex;
+  gap: 1rem;
+  padding-right: 2rem;
+  padding-bottom: 1rem;
+  overflow-x: auto;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  img {
+    flex: 0 0 12.5rem;
+    cursor: pointer;
+    object-fit: cover;
+    user-select: none;
+  }
+}
